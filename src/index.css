@@ -12,3 +12,10 @@
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
+
+
+button {
+  margin: 1rem;
+  padding: 1rem;
+  background-color: rgb(28, 88, 192);
+}

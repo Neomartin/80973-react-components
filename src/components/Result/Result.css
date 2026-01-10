@@ -1,0 +1,13 @@
+.resultWrapper {
+  padding: 2rem;
+  border: crimson 4px solid;
+  border-radius: 8px;
+  margin: 1rem 0;
+  background-color: #333;
+  color: tomato;
+  
+  .resultContent {
+    font-size: 1.5rem;
+    font-weight: bold;
+  }
+}
